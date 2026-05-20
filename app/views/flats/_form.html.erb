@@ -11,10 +11,8 @@
       <%= f.input :number_of_guests, label: 'Number of guests' %>
     </div>
   </div>
-<%= f.input :picture_url, label: "URL de la photo d'illustration", placeholder: "https://images.unsplash.com/..." %>
 
-  <%= f.submit class: 'btn btn-primary w-100 mt-4' %>
-<% end %>
+  <%= f.input :picture_url, label: "URL de la photo d'illustration", placeholder: "https://images.unsplash.com/..." %>
 
-  <%= f.submit class: 'btn btn-primary w-100 mt-4' %>
+  <%= f.submit 'Save Flat', class: 'btn btn-primary w-100 mt-4' %>
 <% end %>
